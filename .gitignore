@@ -1,0 +1,51 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Playwright MCP 자동 생성 산출물 (콘솔 로그/스냅샷)
+/.playwright-mcp/
+
+# Claude Code 개인 로컬 설정 (프로젝트 공용 설정은 .claude/commands/ 등 별도 파일)
+.claude/settings.local.json
+.claude/settings.local.json.bak.*
+# Claude Code Slack 알림 hook 런타임 산출물 (스크립트 자체는 커밋, 상태/로그만 ignore)
+.claude/state/slack-hooks/post.log
+.claude/state/slack-hooks/start-*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
